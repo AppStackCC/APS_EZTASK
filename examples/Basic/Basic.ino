@@ -5,6 +5,10 @@
 */
 #include <aps_eztask.h>
 
+#ifndef LED_BUILTIN
+#define LED_BUILTIN 2  // many ESP32 dev boards expose the on-board LED on GPIO2
+#endif
+
 // Up to 4 tasks.
 APS_EZTASK tasks(4);
 

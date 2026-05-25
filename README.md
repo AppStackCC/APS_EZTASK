@@ -3,9 +3,6 @@
 **A tiny cooperative task scheduler for Arduino** — run callbacks at fixed
 millisecond intervals from `loop()`, without `delay()`.
 
-ตัวจัดคิวงานแบบ cooperative ขนาดเล็กสำหรับ Arduino — สั่งให้ฟังก์ชันทำงานทุก ๆ
-กี่มิลลิวินาทีก็ได้ โดยไม่ต้องใช้ `delay()`
-
 [![CI](https://github.com/AppStackCC/APS_EZTASK/actions/workflows/ci.yml/badge.svg)](https://github.com/AppStackCC/APS_EZTASK/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
