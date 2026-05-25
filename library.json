@@ -1,0 +1,21 @@
+{
+  "name": "APS_EZTASK",
+  "version": "1.0.0",
+  "description": "A tiny cooperative task scheduler for Arduino — run callbacks at fixed millisecond intervals from loop(). Overflow-safe timing, enable/disable per task, no dependencies.",
+  "keywords": "task, scheduler, timer, cooperative, millis, arduino",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AppStackCC/APS_EZTASK.git"
+  },
+  "authors": [
+    {
+      "name": "AppStack (ultra_mcu)",
+      "email": "ultra_mcu@msn.com",
+      "maintainer": true
+    }
+  ],
+  "license": "MIT",
+  "frameworks": "arduino",
+  "platforms": "*",
+  "headers": "aps_eztask.h"
+}

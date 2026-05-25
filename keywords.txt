@@ -1,0 +1,31 @@
+#######################################
+# Syntax Coloring Map for APS_EZTASK
+#######################################
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+APS_EZTASK	KEYWORD1
+
+#######################################
+# Methods and Functions (KEYWORD2)
+#######################################
+
+add	KEYWORD2
+run	KEYWORD2
+start	KEYWORD2
+stop	KEYWORD2
+set_interval	KEYWORD2
+get_interval	KEYWORD2
+set_enable	KEYWORD2
+get_enable	KEYWORD2
+count	KEYWORD2
+capacity	KEYWORD2
+is_running	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+INVALID_INDEX	LITERAL1
